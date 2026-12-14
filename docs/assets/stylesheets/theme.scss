@@ -216,6 +216,13 @@ body .navbar .gitlink-widget-dropdown {
 // LANDING PAGE (minato's own: harbour hero, state legend, feature cards)
 // ===========================================================================
 
+// The hero carries the title of the landing page, so the title block would
+// only repeat it. The ID of the content area outranks atelier's own
+// `#title-block-header.kit-title-block` rule, which sets the display.
+#quarto-content:has(.hero) #title-block-header {
+  display: none;
+}
+
 // On the landing page the hero should begin flush under the navbar, with no
 // band of page background between them. Quarto keeps the title-block's top
 // spacing on `main` even when the title block is hidden, so remove it where a
